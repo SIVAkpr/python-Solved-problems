@@ -1,0 +1,32 @@
+#Hell SIVA, hope your are enjoying
+#siva
+line 1 emitted
+siva
+line4
+123#
+
+for i in range(l):
+            dum.append(a[i])
+            print(dum)
+            if len(dum)<=w:                
+                q=check(dum)
+                if q==1:
+                    ans=ans+q
+                    for k in range(i):
+                        dum.remove(dum[0])
+                        print("*",dum)
+                    continue
+                else:
+                    continue 
+            else:
+                dum.remove(dum[0])
+                q=check(dum)
+                if q==1:
+                    ans=ans+1
+                    print(i)
+                    for k in range(i-1):
+                        dum.remove(dum[0])
+                    continue
+                else:
+                    continue       
+        return ans"""

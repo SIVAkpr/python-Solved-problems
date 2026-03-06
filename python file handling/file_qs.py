@@ -1,0 +1,17 @@
+file1=open("Questions.txt","w")
+file1.write("Who is the prime minister of india\n who is the beauty girls in mepco")
+file1.close()
+file2=open("Answer.txt","w")
+file2.write("1.Modi      2.Shivraj patil\n 1.a 2.b")
+file2.close()
+file1=open("Questions.txt","r")
+file2=open("Answer.txt","r")
+ques=file1.read()
+qlines=ques.split('\n')
+for lines in qlines:
+    print(lines)
+ans=file2.read()
+alines=ans.split('\n')
+print("Correct answers")
+for lines in alines:
+    print(lines)
